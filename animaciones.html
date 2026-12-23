@@ -15,26 +15,25 @@ section.demo{padding:48px 0 80px}.section-title{text-align:center;margin-bottom:
 .panel{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#11243a,#0b1625);padding:26px;min-height:190px;box-shadow:0 15px 45px #0003;position:relative;overflow:hidden}
 .panel:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#18caff0d 50%,transparent 65%);pointer-events:none}
 .panel .num{font-size:11px;letter-spacing:2px;color:var(--cyan);font-weight:800}.panel h3{font-size:25px;margin:10px 0}.panel p{color:var(--muted);margin:0}.symbol{height:190px;border:1px solid #1c4969;border-radius:18px;background:radial-gradient(circle at 50% 45%,#16436a,#0b192a 68%);display:grid;place-items:center;font-size:76px;text-shadow:0 0 35px #00bfff66}
-.from-left,.from-right{opacity:0;transition:transform .95s cubic-bezier(.2,.75,.2,1),opacity .95s ease;will-change:transform}
-.from-left{transform:translateX(-110px)}.from-right{transform:translateX(110px)}
+.from-left,.from-right{opacity:0;transform:translateX(110px);transition:transform .95s cubic-bezier(.2,.75,.2,1),opacity .95s ease;will-change:transform}
 .reveal-row.visible .from-left,.reveal-row.visible .from-right{opacity:1;transform:translateX(0)}
 .reveal-row .from-right{transition-delay:.13s}
 .reveal-row:nth-of-type(odd) .panel{transition-delay:.08s}
 .end{text-align:center;padding:65px 20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#10243a,#091523);margin:20px 0 75px}.end h2{font-size:30px;margin:8px}.end p{color:var(--muted)}
 footer{text-align:center;border-top:1px solid #19344b;padding:25px;color:#6f879e;font-size:12px}
 @keyframes bob{50%{transform:translateY(8px);opacity:.55}}
-@media(max-width:650px){.nav{height:60px}.nav small{font-size:9px}.hero{min-height:70vh}.reveal-row{grid-template-columns:1fr;gap:13px;margin:24px 0 48px}.symbol{height:145px;font-size:62px}.panel{min-height:160px}.from-left{transform:translateX(-65px)}.from-right{transform:translateX(65px)}}
+@media(max-width:650px){.nav{height:60px}.nav small{font-size:9px}.hero{min-height:70vh}.reveal-row{grid-template-columns:1fr;gap:13px;margin:24px 0 48px}.symbol{height:145px;font-size:62px}.panel{min-height:160px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.from-left,.from-right{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav"><div><div class="brand">MARKSTATION<span>.</span></div><div class="tag">SOFTWARE · REPAIR · TECHNOLOGY</div></div><small>PRUEBA DE ANIMACIÓN</small></div></header>
 <main>
-<div class="wrap hero"><div><div class="eyebrow">SCROLL REVEAL · ENTRADA LATERAL</div><h1>El contenido<br><span>cobra vida.</span></h1><p>Baja lentamente por esta página. Verás cómo los textos entran desde un lado y las imágenes desde el contrario, incorporándose suavemente a medida que aparecen en pantalla.</p><a class="btn" href="#prueba">COMENZAR PRUEBA ↓</a><span class="hint">↓ DESLIZA HACIA ABAJO ↓</span></div></div>
+<div class="wrap hero"><div><div class="eyebrow">SCROLL REVEAL · DERECHA A IZQUIERDA</div><h1>El contenido<br><span>cobra vida.</span></h1><p>Baja lentamente por esta página. Todos los elementos entran desde la derecha y se deslizan suavemente hacia la izquierda hasta ocupar su posición.</p><a class="btn" href="#prueba">COMENZAR PRUEBA ↓</a><span class="hint">↓ DESLIZA HACIA ABAJO ↓</span></div></div>
 <section class="demo" id="prueba"><div class="wrap">
 <div class="section-title"><div class="eyebrow">PRUEBA EN VIVO</div><h2>Así se incorporan las secciones</h2><p>Cada bloque se activa cuando llegas a él al desplazarte.</p></div>
-<div class="reveal-row"><article class="panel from-left"><div class="num">01 / PLAYSTATION</div><h3>Desde la izquierda</h3><p>El texto se desliza hacia su posición mientras la imagen entra desde la derecha.</p></article><div class="symbol from-right">🎮</div></div>
-<div class="reveal-row"><div class="symbol from-left">🕹️</div><article class="panel from-right"><div class="num">02 / XBOX</div><h3>Ahora al contrario</h3><p>La dirección se alterna para que la página tenga movimiento y equilibrio visual.</p></article></div>
+<div class="reveal-row"><article class="panel from-left"><div class="num">01 / PLAYSTATION</div><h3>Desde la izquierda</h3><p>El texto y la imagen llegan desde la derecha con el mismo movimiento suave.</p></article><div class="symbol from-right">🎮</div></div>
+<div class="reveal-row"><div class="symbol from-left">🕹️</div><article class="panel from-right"><div class="num">02 / XBOX</div><h3>Ahora al contrario</h3><p>Todos los elementos mantienen una sola dirección de entrada: de derecha a izquierda.</p></article></div>
 <div class="reveal-row"><article class="panel from-left"><div class="num">03 / SOFTWARE</div><h3>Entrada progresiva</h3><p>Los elementos no aparecen de golpe: se desplazan y ganan opacidad con una transición suave.</p></article><div class="symbol from-right">⚙️</div></div>
 <div class="reveal-row"><div class="symbol from-left">💾</div><article class="panel from-right"><div class="num">04 / ALMACENAMIENTO</div><h3>También con imágenes</h3><p>El mismo efecto puede aplicarse a fotos de consolas, servicios y secciones completas.</p></article></div>
 <div class="reveal-row"><article class="panel from-left"><div class="num">05 / MARKSTATION</div><h3>Todo encaja al llegar</h3><p>La animación se ejecuta al entrar cada bloque en pantalla, también en móviles.</p></article><div class="symbol from-right">✦</div></div>
