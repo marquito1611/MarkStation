@@ -4,9 +4,9 @@ Sitio web oficial de MARKSTATION: servicios de software para consolas.
 
 ## Publicación
 
-El sitio se publica automáticamente en GitHub Pages mediante GitHub Actions cada vez que se actualiza la rama `main`.
+El sitio se publica desde la rama `main`, carpeta raíz (`/`), mediante GitHub Pages.
 
-Si Pages no está activado todavía, abre **Settings → Pages** en el repositorio y selecciona **GitHub Actions** como fuente de publicación.
+Configuración: **Settings → Pages → Deploy from a branch → main → /(root)**.
 
 ## Personalización pendiente
 
