@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="MARKSTATION ofrece servicios de software para consolas: modificaciones, solución de errores, instalación de sistemas y cambio de disco duro.">
+  <title>MARKSTATION | Software & Console Services</title>
+  <style>
+    :root{--bg:#080d18;--panel:#101a2b;--panel2:#0c1524;--line:rgba(148,163,184,.16);--text:#f4f7fb;--muted:#9aa9bd;--blue:#55a7ff;--cyan:#62e1ed;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,rgba(30,93,163,.18),transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.12em;font-size:18px}.brand-mark{width:37px;height:37px;border:1px solid rgba(85,167,255,.55);border-radius:11px;display:grid;place-items:center;color:var(--cyan);background:linear-gradient(145deg,rgba(85,167,255,.18),rgba(98,225,237,.04));font-size:17px}
+    nav{display:flex;gap:27px;color:#b8c4d5;font-size:13px}nav a:hover,.text-link:hover{color:var(--cyan)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid rgba(85,167,255,.55);background:linear-gradient(120deg,#1765b5,#168b9b);color:white;padding:12px 18px;border-radius:10px;font-weight:700;font-size:13px;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+    .hero{padding:105px 0 88px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;min-height:590px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}
+    h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-.065em;margin:22px 0 22px;font-weight:900}.gradient{background:linear-gradient(100deg,#fff 10%,#83c7ff 60%,#62e1ed);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:570px;color:var(--muted);font-size:17px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn.secondary{background:transparent;border-color:var(--line);color:#dce7f5}.hero-note{margin-top:24px;color:#788ba5;font-size:12px}
+    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orbit{position:absolute;width:340px;height:340px;border:1px solid rgba(85,167,255,.2);border-radius:50%;box-shadow:0 0 70px rgba(33,125,214,.1),inset 0 0 65px rgba(33,125,214,.06)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(98,225,237,.15);border-radius:50%;inset:28px}.orbit:after{inset:66px;border-color:rgba(85,167,255,.22)}
+    .chip{position:relative;width:220px;height:220px;border:1px solid rgba(98,225,237,.42);border-radius:35px;background:linear-gradient(145deg,#172b45,#0b1423 70%);display:grid;place-items:center;box-shadow:0 30px 90px rgba(0,0,0,.45),0 0 65px rgba(44,150,230,.16);transform:rotate(-8deg)}.chip-inner{width:142px;height:142px;border:1px solid rgba(85,167,255,.35);border-radius:25px;display:grid;place-items:center;color:var(--cyan);font-size:49px;background:rgba(7,17,31,.65)}.chip-label{position:absolute;bottom:23px;font-size:10px;letter-spacing:.22em;color:#a8c9e9;font-weight:800}
+    .float-tag{position:absolute;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#111d2e;color:#c8d8e9;font-size:11px;box-shadow:0 12px 35px #0005}.tag-a{top:55px;right:0}.tag-b{bottom:58px;left:0}
+    section{padding:82px 0}.section-head{max-width:650px;margin-bottom:36px}.kicker{font-size:11px;letter-spacing:.18em;color:var(--cyan);font-weight:800;text-transform:uppercase}.section-head h2{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.04em;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{padding:25px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,rgba(17,29,47,.94),rgba(10,18,31,.94));min-height:205px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:rgba(85,167,255,.45)}.icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:rgba(85,167,255,.12);color:var(--cyan);font-size:20px;margin-bottom:18px}.card h3{font-size:17px;margin:0 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}
+    .platforms{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.platform{padding:21px;border:1px solid var(--line);background:var(--panel2);border-radius:13px}.platform strong{display:block;font-size:17px}.platform span{font-size:11px;color:var(--muted)}
+    .promise{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;border:1px solid var(--line);background:linear-gradient(120deg,rgba(19,45,72,.8),rgba(12,21,36,.9));border-radius:18px;padding:35px}.promise h2{font-size:30px;line-height:1.15;margin:10px 0}.promise p{color:var(--muted);font-size:14px;margin:0}.checks{display:grid;gap:13px}.check{display:flex;align-items:center;gap:11px;color:#d3dfed;font-size:13px}.check b{width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:rgba(98,225,237,.12);color:var(--cyan);font-size:12px}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:36px;border:1px solid rgba(85,167,255,.25);border-radius:18px;background:radial-gradient(ellipse at 90% 20%,rgba(36,125,194,.2),transparent 45%),#101a2b}.contact h2{font-size:30px;margin:8px 0}.contact p{margin:0;color:var(--muted);font-size:14px}.contact .placeholder{margin-top:12px;color:#f2c879;font-size:12px}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#7789a2;font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:76px 0 50px;gap:15px}.visual{min-height:330px}.orbit{width:280px;height:280px}.chip{width:185px;height:185px}.chip-inner{width:120px;height:120px}.tag-a{right:2%}.tag-b{left:2%}.services{grid-template-columns:repeat(2,1fr)}.platforms{grid-template-columns:repeat(2,1fr)}.promise{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.wrap{width:min(100% - 30px,var(--max))}.topbar{height:68px}.brand{font-size:15px}.nav-cta{padding:10px 12px;font-size:11px}.hero{padding-top:65px;min-height:auto}h1{font-size:53px}.hero p{font-size:15px}.visual{min-height:290px}.orbit{width:245px;height:245px}.chip{width:165px;height:165px}.chip-inner{width:105px;height:105px;font-size:39px}.tag-a{top:22px}.tag-b{bottom:28px}section{padding:62px 0}.services{grid-template-columns:1fr}.card{min-height:auto}.promise{padding:25px}.contact{padding:25px}.contact h2{font-size:26px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#inicio" aria-label="MARKSTATION inicio"><span class="brand-mark">M</span><span>MARKSTATION</span></a>
+    <nav aria-label="Navegación principal"><a href="#servicios">Servicios</a><a href="#consolas">Consolas</a><a href="#nosotros">Enfoque</a><a href="#contacto">Contacto</a></nav>
+    <a class="nav-cta" href="#contacto">Solicitar información <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="inicio">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> SOFTWARE &amp; CONSOLE SERVICES</div>
+        <h1>Tu consola.<br><span class="gradient">A otro nivel.</span></h1>
+        <p>Soluciones de software para consolas: modificaciones, instalación de sistemas, solución de errores y mejoras de almacenamiento. Servicio técnico enfocado en software, sin abrir la consola.</p>
+        <div class="actions"><a class="btn" href="#servicios">Explorar servicios <span>→</span></a><a class="btn secondary" href="#consolas">Ver plataformas</a></div>
+        <div class="hero-note">Atención especializada · Soluciones de software · Asesoramiento</div>
+      </div>
+      <div class="visual" aria-hidden="true"><div class="orbit"></div><div class="chip"><div class="chip-inner">⌘</div><div class="chip-label">MARKSTATION</div></div><div class="float-tag tag-a">SYSTEM · SOFTWARE</div><div class="float-tag tag-b">CONSOLE SERVICES</div></div>
+    </section>
+
+    <section id="servicios" style="background:rgba(12,21,36,.55);border-block:1px solid var(--line)">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Qué hacemos</div><h2>Servicios especializados<br>para tu consola.</h2><p>Asistencia de software y configuración para mantener tu consola funcionando como debe.</p></div>
+        <div class="services">
+          <article class="card"><div class="icon">⌘</div><h3>Modificaciones de software</h3><p>Modificaciones y configuración de software en consolas compatibles. No realizamos modificaciones físicas ni abrimos los equipos.</p></article>
+          <article class="card"><div class="icon">⚙</div><h3>Solución de problemas</h3><p>Diagnóstico y solución de errores, bloqueos, fallos del sistema y otros problemas de software.</p></article>
+          <article class="card"><div class="icon">↻</div><h3>Instalación de sistemas</h3><p>Instalación, reinstalación, actualización y recuperación del sistema de la consola.</p></article>
+          <article class="card"><div class="icon">▤</div><h3>Cambio de disco duro</h3><p>Sustitución del disco duro y preparación del almacenamiento para dejar la consola lista para configurar.</p></article>
+          <article class="card"><div class="icon">▣</div><h3>Almacenamiento externo</h3><p>Configuración de discos externos y memorias USB, según la compatibilidad de cada consola.</p></article>
+          <article class="card"><div class="icon">✧</div><h3>Aplicaciones y herramientas</h3><p>Instalación y configuración de aplicaciones, herramientas y homebrew compatibles.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="consolas">
+      <div class="section-head"><div class="kicker">Plataformas</div><h2>Experiencia en distintas generaciones.</h2><p>La disponibilidad de cada servicio depende del modelo, versión del sistema y compatibilidad del equipo.</p></div>
+      <div class="platforms">
+        <div class="platform"><strong>PlayStation 5</strong><span>Servicios compatibles según versión</span></div>
+        <div class="platform"><strong>PlayStation 4</strong><span>Software y configuración</span></div>
+        <div class="platform"><strong>PlayStation 3</strong><span>Sistemas y herramientas</span></div>
+        <div class="platform"><strong>Xbox 360</strong><span>Servicios compatibles</span></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="nosotros">
+      <div class="promise">
+        <div><div class="kicker">El enfoque MARKSTATION</div><h2>Soluciones claras.<br>Atención especializada.</h2><p>Nos enfocamos en el software, la configuración y el almacenamiento de consolas. Antes de realizar un servicio, se comprueba la compatibilidad del modelo y su versión.</p></div>
+        <div class="checks"><div class="check"><b>✓</b> Modificaciones exclusivamente por software</div><div class="check"><b>✓</b> No abrimos las consolas ni hacemos reparaciones físicas</div><div class="check"><b>✓</b> Instalación y reinstalación de sistemas</div><div class="check"><b>✓</b> Cambio y configuración de discos duros</div></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="contacto">
+      <div class="contact">
+        <div><div class="kicker">Hablemos de tu consola</div><h2>¿Qué necesita tu consola?</h2><p>Consulta por el servicio que necesitas y confirma la compatibilidad de tu equipo.</p><div class="placeholder">Contacto directo: añade aquí tu WhatsApp o redes sociales.</div></div>
+        <a class="btn" href="mailto:?subject=Consulta%20MARKSTATION&body=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20para%20mi%20consola.">Enviar consulta por correo <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><span>© <span id="year"></span> MARKSTATION. Todos los derechos reservados.</span><span>SOFTWARE · REPAIR · TECHNOLOGY</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
